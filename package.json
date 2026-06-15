@@ -1,0 +1,21 @@
+{
+  "name": "price-tracker-fullstack",
+  "version": "1.0.0",
+  "description": "Fullstack app with React frontend and Node/Express backend for price tracking.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "backend": "node server.js",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "npx concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "dependencies": {
+    "yahoo-finance2": "^2.13.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
